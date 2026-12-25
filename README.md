@@ -2,6 +2,10 @@
 
 Finds routes across a campus grid and compares three search algorithms: Uniform Cost Search, Greedy Best-First Search and A*. Built for SOFE 3720 (Introduction to AI) at Ontario Tech by Group 4.
 
+![UCS, Greedy and A* on the same map](docs/route-comparison.svg)
+
+_Same map, three algorithms. Pink is the route, blue is every cell the search checked._
+
 ## Results
 
 100 x 100 grid, no walls, every step costs 1, average of 10 maps:
